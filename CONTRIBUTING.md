@@ -56,11 +56,11 @@ Available demos: `frame`, `list1`, `list2`, `table1`, `table2`, `table3`, `bingo
 - Follow standard Go conventions and formatting (`gofmt`).
 - Keep demos self-contained and focused on demonstrating specific ProntoGUI features.
 - Use clear variable and function names that help readers understand the example.
-- Include the BSD 3-Clause license header in all new Go source files.
+- Include the MIT license header in all new Go source files.
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [BSD 3-Clause License](LICENSE) that covers this project.
+By contributing, you agree that your contributions will be licensed under the [MIT License](LICENSE) that covers this project.
 
 ## Questions?
 
